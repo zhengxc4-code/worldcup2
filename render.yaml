@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: world-cup-forecast
+    runtime: node
+    plan: starter
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_FILE
+        value: /opt/render/project/src/storage/site-data.json
+      - key: SYNC_INTERVAL_MINUTES
+        value: "30"
+      - key: DAILY_SYNC_HOUR
+        value: "7"
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: NEWS_RSS_URLS
+        value: https://feeds.bbci.co.uk/sport/football/rss.xml,https://www.theguardian.com/football/rss,https://www.skysports.com/rss/12040
+      - key: FRIENDLIES_RESULTS_URL
+        value: https://www.theguardian.com/football/friendlies/results
+      - key: SQUADS_SOURCE_URL
+        sync: false
+      - key: SITE_DATA_SOURCE_URL
+        sync: false
+      - key: API_FOOTBALL_KEY
+        sync: false
+      - key: API_FOOTBALL_FIXTURES_URL
+        sync: false
+      - key: SPORTMONKS_API_TOKEN
+        sync: false
+      - key: SPORTMONKS_FIXTURES_URL
+        sync: false
+    disk:
+      name: site-data
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1

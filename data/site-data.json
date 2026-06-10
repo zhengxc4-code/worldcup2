@@ -1,0 +1,1563 @@
+{
+  "updatedAt": "2026-06-08T23:12:43.283Z",
+  "source": "local-demo",
+  "analysisDate": "2026-06-08",
+  "analysisLabel": "2026-06-08 赛前情报日",
+  "sourcePolicy": {
+    "official": "赛程、场地、历史大赛赛果优先使用 FIFA、UEFA、各足协和中国体育彩票官方信息。",
+    "news": "新闻、伤病、首发预测可自动同步 RSS/API，但需要显示来源、时间和可信度。",
+    "rumor": "内讧、伤病传闻和更衣室消息只作为待核实风险信号，不写成确定事实。"
+  },
+  "sync": {
+    "mode": "manual",
+    "updatedAt": "2026-06-08T23:12:43.283Z",
+    "providers": [
+      "rss-news",
+      "friendlies-results"
+    ],
+    "errors": [],
+    "manualSyncProtected": true,
+    "syncIntervalMinutes": 1440,
+    "dailySyncHour": 7,
+    "nextDailySyncAt": "2026-06-09T14:00:00.000Z"
+  },
+  "friendlies": [
+    {
+      "id": "friendly-2026-06-08-france-northern-ireland",
+      "date": "2026-06-08",
+      "competition": "International friendly",
+      "home": "France",
+      "away": "Northern Ireland",
+      "homeScore": 3,
+      "awayScore": 1,
+      "result": "France 3-1 Northern Ireland",
+      "source": "The Guardian results / Cadena SER",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "法国",
+        "北爱尔兰"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-08-netherlands-uzbekistan",
+      "date": "2026-06-08",
+      "competition": "International friendly",
+      "home": "Netherlands",
+      "away": "Uzbekistan",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Netherlands 2-1 Uzbekistan",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "荷兰",
+        "乌兹别克斯坦"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-07-argentina-honduras",
+      "date": "2026-06-07",
+      "competition": "International friendly",
+      "home": "Argentina",
+      "away": "Honduras",
+      "homeScore": 2,
+      "awayScore": 0,
+      "result": "Argentina 2-0 Honduras",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "阿根廷"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-07-morocco-norway",
+      "date": "2026-06-07",
+      "competition": "International friendly",
+      "home": "Morocco",
+      "away": "Norway",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Morocco 1-1 Norway",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "摩洛哥",
+        "挪威"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-brazil-egypt",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Brazil",
+      "away": "Egypt",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Brazil 2-1 Egypt",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "巴西",
+        "埃及"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-england-new-zealand",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "England",
+      "away": "New Zealand",
+      "homeScore": 1,
+      "awayScore": 0,
+      "result": "England 1-0 New Zealand",
+      "source": "The Guardian results / Sky Sports",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "英格兰",
+        "新西兰"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-usa-germany",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "USA",
+      "away": "Germany",
+      "homeScore": 1,
+      "awayScore": 2,
+      "result": "USA 1-2 Germany",
+      "source": "The Guardian results / AP",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "美国",
+        "德国"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-belgium-tunisia",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Belgium",
+      "away": "Tunisia",
+      "homeScore": 5,
+      "awayScore": 0,
+      "result": "Belgium 5-0 Tunisia",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "比利时",
+        "突尼斯"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-portugal-chile",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Portugal",
+      "away": "Chile",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Portugal 2-1 Chile",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "葡萄牙"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-canada-ireland",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Canada",
+      "away": "Rep of Ireland",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Canada 1-1 Rep of Ireland",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "加拿大"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-04-france-cote-divoire",
+      "date": "2026-06-04",
+      "competition": "International friendly",
+      "home": "France",
+      "away": "Côte d’Ivoire",
+      "homeScore": 1,
+      "awayScore": 2,
+      "result": "France 1-2 Côte d’Ivoire",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "法国",
+        "科特迪瓦"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-04-spain-iraq",
+      "date": "2026-06-04",
+      "competition": "International friendly",
+      "home": "Spain",
+      "away": "Iraq",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Spain 1-1 Iraq",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "西班牙",
+        "伊拉克"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-03-netherlands-algeria",
+      "date": "2026-06-03",
+      "competition": "International friendly",
+      "home": "Netherlands",
+      "away": "Algeria",
+      "homeScore": 0,
+      "awayScore": 1,
+      "result": "Netherlands 0-1 Algeria",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "荷兰",
+        "阿尔及利亚"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-02-croatia-belgium",
+      "date": "2026-06-02",
+      "competition": "International friendly",
+      "home": "Croatia",
+      "away": "Belgium",
+      "homeScore": 0,
+      "awayScore": 2,
+      "result": "Croatia 0-2 Belgium",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "克罗地亚",
+        "比利时"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-brazil-panama",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "Brazil",
+      "away": "Panama",
+      "homeScore": 6,
+      "awayScore": 2,
+      "result": "Brazil 6-2 Panama",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "巴西",
+        "巴拿马"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-usa-senegal",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "USA",
+      "away": "Senegal",
+      "homeScore": 3,
+      "awayScore": 2,
+      "result": "USA 3-2 Senegal",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "美国",
+        "塞内加尔"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-germany-finland",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "Germany",
+      "away": "Finland",
+      "homeScore": 4,
+      "awayScore": 0,
+      "result": "Germany 4-0 Finland",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "德国"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "rss-fee7c90a",
+      "title": "Wolves sign Trippier and in Jimenez talks",
+      "summary": "Wolves sign former England full-back Kieran Trippier and are in talks to re-sign former striker Raul Jimenez on a free transfer.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c70yz917vkko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 22:38:25 GMT",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "传闻监控",
+      "category": "rumor"
+    },
+    {
+      "id": "rss-a91982bb",
+      "title": "Top African referee Omar Artan refused access to US and will miss World Cup",
+      "summary": "<ul><li><p>Was going to be first Somalian to officiate at a World Cup</p></li><li><p>‘He deserves the support of the football community’</p></li></ul><p>A Somali referee, who was set to become the first person from his country to officiate at a World Cup, has ",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/top-african-referee-omar-artan-refused-access-to-the-united-states",
+      "publishedAt": "Mon, 08 Jun 2026 22:17:22 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-a0e42b5f",
+      "title": "O'Neill praises 'fantastic' departing Deschamps",
+      "summary": "Northern Ireland boss Michael O'Neill praises outgoing French boss Didier Deschamps as a \"fantastic national team manager\".",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/articles/cz0j4nk33g5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 22:16:07 GMT",
+      "teams": [
+        "北爱尔兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-13c202cf",
+      "title": "Somali referee Artan to miss World Cup after being barred from entering US",
+      "summary": "Omar Artan, who was set to be the first Somali to referee at the World Cup finals, is dropped from the list of officials after he was denied entry to the United States.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cnv9drg0qzgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 21:42:25 GMT",
+      "teams": [
+        "美国"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-74e70269",
+      "title": "Spurs close in on Man City's Savinho - Tuesday's gossip",
+      "summary": "Spurs make progress with negotiations to sign Manchester City winger Savinho, Manchester United are battling their city rivals for Nottingham Forest midfielder Elliot Anderson, Atletico Madrid and Barcelona eye Chelsea full-back Marc Cucurella, plus more.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cj9gjvedwp3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 21:36:49 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-2ae58b42",
+      "title": "‘Luckily I play with my feet’: Spence talks up World Cup hopes despite broken jaw",
+      "summary": "<p>England defender getting used to protective brace and hopeful of contributing to Tuchel’s tournament effort</p><p>In the disorientation of the moment, as Djed Spence lay on the turf, the pain radiating from the left side of his jaw, it was tempting to wonde",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/djed-spence-england-world-cup-broken-jaw",
+      "publishedAt": "Mon, 08 Jun 2026 21:30:35 GMT",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "france-olise-hat-trick-2026-06-08",
+      "title": "法国赛前热身：奥利塞对北爱尔兰上演帽子戏法",
+      "summary": "媒体报道法国 3-1 击败北爱尔兰，Michael Olise 打进三球。该信息用于上调法国近期状态和右路威胁，但仍需等待世界杯首发名单确认。",
+      "source": "Cadena SER / Yahoo Sports",
+      "url": "https://cadenaser.com/nacional/2026/06/08/olise-avisa-antes-del-mundial-hat-trick-en-el-ultimo-partido-de-preparacion-de-la-seleccion-francesa-cadena-ser/",
+      "publishedAt": "2026-06-08T21:17:51.000Z",
+      "teams": [
+        "法国",
+        "北爱尔兰"
+      ],
+      "confidence": "媒体交叉确认"
+    },
+    {
+      "id": "rss-e2fe1559",
+      "title": "McGinn in the form of his life and now dancing to Scotland's tune",
+      "summary": "If Scotland hit the mark in their upcoming matches the way John McGinn does in front of the media then this could be a special World Cup for Steve Clarke's side, writes Tom English.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cn94d7w2zylo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 21:00:53 GMT",
+      "teams": [
+        "苏格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-492fd4b2",
+      "title": "Palace hold initial talks with Lens manager Sage",
+      "summary": "Crystal Palace hold talks with Lens manager Pierre Sage about becoming their new head coach.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c20ypg5vyveo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 20:47:49 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-9c144177",
+      "title": "Fifa vice-president Victor Montagliani: ‘MLS can become the second-biggest league in the world. Maybe the biggest’",
+      "summary": "<p>The Canadian has been tipped as Gianni Infantino’s successor. He defends World Cup ticket prices and explains why the Premier League may soon have a rival</p><p>Victor Montagliani believes the World Cup will trigger a “cultural revolution” in North America ",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/fifa-vice-president-victor-montagliani-world-cup",
+      "publishedAt": "Mon, 08 Jun 2026 19:33:02 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-70199545",
+      "title": "Netherlands' Timber out of World Cup with injury",
+      "summary": "Arsenal defender Jurrien Timber is ruled out of the Netherlands' World Cup campaign with a groin injury, while Brazil's Neymar is making good progress from injury.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c4gyrpve234o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 19:21:58 GMT",
+      "teams": [
+        "巴西",
+        "荷兰"
+      ],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "injury"
+    },
+    {
+      "id": "rss-edfa1523",
+      "title": "‘We’re going to be in an unreal, mad World Cup time zone’: Kelly Cates on presenting in Salford at 2am",
+      "summary": "<p>BBC TV and radio host on sportswashing, the brilliance of watching Argentina up close and why Donald Trump won’t be able to hijack the football glory</p><p>“Before every tournament there are always concerns,” <a href=\"https://www.theguardian.com/tv-and-radi",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/kelly-cates-interview-presenting-world-cup-salford-2am-bbc",
+      "publishedAt": "Mon, 08 Jun 2026 19:00:33 GMT",
+      "teams": [
+        "阿根廷"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-8accb237",
+      "title": "Revealed: David Sullivan’s Sunday Sport sold sexualised images of 15-year-old girls",
+      "summary": "<p>Sunday Sport’s ‘Countdown to 16’ used revealing photoshoots with young girls to trail topless pictures published after their 16th birthdays</p><p>In 1987, the tabloid press in Britain was at the peak of its powers. The Sun newspaper, with its brash celebrit",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/media/2026/jun/08/revealed-david-sullivan-sunday-sport-sold-sexualised-images-girls",
+      "publishedAt": "Mon, 08 Jun 2026 18:15:24 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-cba1eed7",
+      "title": "Scotland in World Cup war of words with Norway over cancelled training match",
+      "summary": "<ul><li><p>Scotland branded ‘unprofessional, weak’</p></li><li><p>John McGinn: ‘Our job is to look after Scotland’</p></li></ul><p>Scotland’s return to the World Cup after a 28-year absence has been immediately overshadowed by a war of words with Norway. Steve",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/scotland-in-world-cup-war-of-words-with-norway-over-cancelled-training-match",
+      "publishedAt": "Mon, 08 Jun 2026 17:56:09 GMT",
+      "teams": [
+        "挪威",
+        "苏格兰"
+      ],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "injury"
+    },
+    {
+      "id": "rss-40d7a647",
+      "title": "Semi-automated offside is coming for the World Cup. Here’s how one referee uses it",
+      "summary": "<p>Micheal Barwegan is part of an all-Canadian crew at this World Cup, and says the new offside system makes his job easier in some ways</p><p>The 2026 World Cup will be the first edition of the tournament to feature semi-automated offside technology, utilizin",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/semi-automated-offside-world-cup",
+      "publishedAt": "Mon, 08 Jun 2026 17:30:31 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-e2a19b40",
+      "title": "Lassana Diarra settles with Fifa and Belgian FA after landmark transfer case",
+      "summary": "<ul><li><p>Former Chelsea and Real Madrid midfielder wanted €65m</p></li><li><p>He was denied a transfer to Charleroi in Belgium in 2014</p></li></ul><p>Lassana Diarra has reached a settlement with Fifa and the Belgian Football Association over claims for comp",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/lassana-diarra-settles-with-fifa-and-belgian-fa-after-landmark-transfer-case",
+      "publishedAt": "Mon, 08 Jun 2026 16:57:37 GMT",
+      "teams": [
+        "法国",
+        "比利时"
+      ],
+      "confidence": "传闻监控",
+      "category": "rumor"
+    },
+    {
+      "id": "rss-57b6debf",
+      "title": "‘I am feeling good’: Christian Eriksen back home after collapsing on pitch again",
+      "summary": "<ul><li><p>34-year-old issues positive health update on Instagram</p></li><li><p>Dane lost consciousness in Ukraine friendly on Sunday</p></li></ul><p>Christian Eriksen said he is “feeling good” and his “recovery has already started” after being discharged fro",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/christian-eriksen-collapse-discharged-close-denmark-team-doctor",
+      "publishedAt": "Mon, 08 Jun 2026 16:44:35 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-b185fc35",
+      "title": "WSL2 side Durham warn they will ‘cease operations’ without cash injection in 21 days",
+      "summary": "<ul><li><p>‘Do not have sufficient funds to operate in 26-27 season’</p></li><li><p>Talks with potential investors ‘have fallen away’</p></li></ul><p>Durham, the Women’s Super League 2 side, have issued an urgent plea for funding and warned that they will have",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/wsl2-side-durham-warn-they-will-cease-operations-without-cash-injection-in-21-days",
+      "publishedAt": "Mon, 08 Jun 2026 16:41:20 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-ad94553c",
+      "title": "Eriksen at home and 'doing well' after collapse",
+      "summary": "Christian Eriksen says he is \"doing well\" and is at home with his family following his collapse in Sunday's game against Ukraine.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c9w2kpyx58no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 16:29:19 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-715491b8",
+      "title": "Manchester United think they can beat City to £100m-rated Elliot Anderson",
+      "summary": "<ul><li><p>Nottingham Forest rejected City’s £80m bid for midfielder</p></li><li><p>United’s Jason Wilcox also monitoring Mateus Fernandes</p></li></ul><p>Manchester United remain intent on signing Elliot Anderson, with the club’s executives optimistic they ca",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/manchester-united-city-100m-elliot-anderson-transfer-news",
+      "publishedAt": "Mon, 08 Jun 2026 16:05:15 GMT",
+      "teams": [],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "squad"
+    },
+    {
+      "id": "rss-b6c26d18",
+      "title": "Rashford 'dead cert to start for me' - Walcott",
+      "summary": "Former England winger Theo Walcott is \"most psyched\" about Marcus Rashford for the Three Lions at the World Cup.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c07yepr7xj0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 16:00:12 GMT",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-3c2ef22",
+      "title": "Billionaire West Ham co-owner accused of abusing his power and preying on women for sex",
+      "summary": "Women say David Sullivan told them they needed to have sex with him to feature in his newspapers.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/news/articles/cj9p2lm7epeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 16:00:01 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-b9ef9978",
+      "title": "Man City and Chelsea remain in talks over Maresca",
+      "summary": "Manchester City are continuing negotiations with Chelsea to appoint Enzo Maresca as their new manager.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cql1v2ped53o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 15:10:20 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-3ae8fff9",
+      "title": "Norway boss brands Scotland's Clarke 'unprofessional'",
+      "summary": "Steve Clarke is branded \"unprofessional\" by Norway counterpart Stale Solbakken after Scotland cancelled a training-ground friendly before the World Cup.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c17ylw8vz05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 14:23:55 GMT",
+      "teams": [
+        "挪威",
+        "苏格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-3bbd0dab",
+      "title": "Lionesses need setbacks like Spain loss - Wiegman",
+      "summary": "Sarina Wiegman says her \"hurt\" England side need setbacks like their humbling defeat by Spain in order to improve.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c892lp9q7j0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 14:15:53 GMT",
+      "teams": [
+        "英格兰",
+        "西班牙"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-3845b2e8",
+      "title": "Ex-England midfielder Dyer named new Southend boss",
+      "summary": "Southend United appoint ex-Ipswich, Newcastle and England midfielder Kieron Dyer as their new head coach on an initial two-year contract.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c9d33n2dexyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 14:03:48 GMT",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-5c8cb6c5",
+      "title": "How can athletes play with ICDs, and what happens when one goes off?",
+      "summary": "BBC Sport explores how athletes with cardiac health issues are able to continue playing, the risks, and what happens when an ICD goes off.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/ceqdnr89yy0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 13:59:10 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-dca32dd3",
+      "title": "Lauren Hemp confident Lionesses will bounce back from Spain hammering",
+      "summary": "<ul><li><p>European champions beaten 4-0 in Mallorca on Friday</p></li><li><p>Hemp: ‘As a group, we’ve come together and stuck together’</p></li></ul><p>Lauren Hemp says the England squad are sticking together after their <a href=\"https://www.theguardian.com/f",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/lauren-hemp-england-lionesses-spain-ukraine",
+      "publishedAt": "Mon, 08 Jun 2026 13:12:48 GMT",
+      "teams": [
+        "巴西",
+        "英格兰",
+        "西班牙"
+      ],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "squad"
+    },
+    {
+      "id": "rss-ae72fc3e",
+      "title": "How to win the World Cup – video explainer",
+      "summary": "<p>What does it actually take to win a World Cup? Talent? Tactics? A functioning democracy? Not necessarily.</p><p></p><p>As the 2026 World Cup begins, the largest ever, we analysed all 22 past tournaments to find the common threads that link every single cham",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/video/2026/jun/08/how-to-win-the-world-cup-video-explainer",
+      "publishedAt": "Mon, 08 Jun 2026 10:41:40 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-d7bed5af",
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "summary": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/womens-transfer-window-summer-2026-all-deals-from-world",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/jun/08/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "publishedAt": "Mon, 08 Jun 2026 09:00:05 GMT",
+      "teams": [],
+      "confidence": "传闻监控",
+      "category": "rumor"
+    },
+    {
+      "id": "rss-2eccbc98",
+      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
+      "summary": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues\">Con",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/jun/08/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
+      "publishedAt": "Mon, 08 Jun 2026 09:00:03 GMT",
+      "teams": [],
+      "confidence": "传闻监控",
+      "category": "rumor"
+    },
+    {
+      "id": "rss-2b596406",
+      "title": "Who am I? Guess World Cup star No 1",
+      "summary": "Will you get today's player in as few attempts as possible?",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cpwpn4kvd2do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 05:47:05 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-8b9d5199",
+      "title": "Why Olise can be one of France's very best - Clichy",
+      "summary": "Former France international Gael Clichy explains why Bayern Munich's France forward Michael Olise could be the breakout star of this summer's World Cup.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c2020jylzk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 08 Jun 2026 05:41:53 GMT",
+      "teams": [
+        "法国"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-96752b56",
+      "title": "Florentino Pérez to remain as Real Madrid president after overwhelming election win",
+      "summary": "<ul><li><p>Enrique Riquelme loses challenge against Pérez</p></li><li><p>José Mourinho will now be confirmed as manager</p></li></ul><p>Florentino Pérez will continue as president of Real Madrid after winning their first elections in 20 years, paving the way f",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/08/florentino-perez-to-remain-as-real-madrid-president-after-overwhelming-election-win",
+      "publishedAt": "Mon, 08 Jun 2026 00:06:34 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-6958400c",
+      "title": "Modric still casts a spell as Croatia win warm-up with England to come",
+      "summary": "<ul><li><p>Croatia 2-1 Slovenia</p></li><li><p>Modric scores on what could be last game on home turf</p></li></ul><p>Luka Modric discarded his protective mask, accepted Zlatko Dalic’s congratulations and half-waved bashfully to a vigorously appreciative crowd.",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/07/modric-still-casts-a-spell-as-croatia-win-warm-up-with-england-to-come",
+      "publishedAt": "Sun, 07 Jun 2026 22:47:41 GMT",
+      "teams": [
+        "英格兰",
+        "克罗地亚"
+      ],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "injury"
+    },
+    {
+      "id": "rss-f8453766",
+      "title": "‘It leaves a bad taste in my mouth’: Columbus embraces NWSL while questioning the cost",
+      "summary": "<p>A $205m expansion team is the latest step in the league’s rapid growth, but conflicts over funding and facilities show the tensions of public-private unions in sports</p><p>Sports fans’ connection to their team of choice is usually strengthened by high poin",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/2026/jun/07/nwsl-columbus-expansion-public-funding-park-dispute-fans",
+      "publishedAt": "Sun, 07 Jun 2026 11:00:33 GMT",
+      "teams": [
+        "美国"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-3249b175",
+      "title": "How to watch the World Cup on the BBC and ITV",
+      "summary": "All the TV and radio details for each of the 2026 World Cup group games.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c20y4ppqy94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 06 Jun 2026 20:30:36 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-cf82f839",
+      "title": "Bracketology: predict a path to World Cup victory",
+      "summary": "<p>Click your way through the group stage and the knockouts to crown champion</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/04/bracketology-predict-a-path-to-world-cup-victory\">Continue reading...</a>",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/jun/04/bracketology-predict-a-path-to-world-cup-victory",
+      "publishedAt": "Thu, 04 Jun 2026 10:00:48 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-d6dfb58e",
+      "title": "World Cup 2026: guide to all 1,248 players",
+      "summary": "<p>Everything you need to know (and more) about every squad member. Click on the player pictures for more information</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/04/world-cup-2026-complete-player-guide\">Continue reading...</a>",
+      "source": "www.theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/jun/04/world-cup-2026-complete-player-guide",
+      "publishedAt": "Thu, 04 Jun 2026 08:55:49 GMT",
+      "teams": [],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "squad"
+    },
+    {
+      "id": "rss-c367efb3",
+      "title": "World Cup 2026: All 48 squads confirmed",
+      "summary": "All 48 confirmed squads for the 2026 World Cup in the US, Canada and Mexico.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/cvgz43lgn15o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 02 Jun 2026 12:43:21 GMT",
+      "teams": [
+        "加拿大",
+        "墨西哥"
+      ],
+      "confidence": "媒体来源，需赛前复核",
+      "category": "squad"
+    },
+    {
+      "id": "rss-e3dcb4d2",
+      "title": "Download your World Cup 2026 wallchart",
+      "summary": "Get your essential piece of kit now by downloading the Fifa World Cup 2026 wallchart.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.com/sport/football/articles/c4g51wd9px6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 02 Jun 2026 11:06:39 GMT",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-fee889e7",
+      "title": "Defending champ Maria 'surprised' at Queen's wildcard snub",
+      "summary": "Defending champion Tatjana Maria was surprised not to receive a wildcard for this year's HSBC Championships but has been overwhelmed by the positive response from members at Queen's Club.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/tennis/news/12040/13552029/tatjana-maria-reigning-queens-club-champion-surprised-at-wildcard-snub-with-the-respect-for-me-i-thought-i-deserved-one",
+      "publishedAt": "Mon, 08 Jun 2026 20:39:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-494d39e0",
+      "title": "Somali referee dropped from World Cup after US visa denial",
+      "summary": "Africa's top referee will not be allowed to officiate at the World Cup after he was refused entry to the USA, FIFA has confirmed.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13552142/somali-referee-dropped-from-world-cup-omar-artan-misses-out-on-tournament-after-us-visa-denial",
+      "publishedAt": "Mon, 08 Jun 2026 23:05:00 BST",
+      "teams": [
+        "美国"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-ce0ee151",
+      "title": "Will England pair Littler and Humphries right the wrongs at World Cup of Darts?",
+      "summary": "All eyes will be on the England partnership of Luke Littler and Luke Humphries as they prepare to right the wrongs of their 2025 showing at this year's World Cup of Darts.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/darts/news/12040/13552077/world-cup-of-darts-2026-will-englands-luke-littler-and-luke-humphries-right-the-wrongs-of-last-years-showing",
+      "publishedAt": "Mon, 08 Jun 2026 20:14:00 BST",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-ef784493",
+      "title": "Brundle salutes 'unbeatable' Antonelli, gives verdict on Monaco penalties",
+      "summary": "F1 fans have often said to me, 'we are thinking of going to Monaco, where should we get a grandstand seat and isn't race day all about follow the leader?'",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/f1/news/12040/13552010/monaco-gp-martin-brundle-salutes-unbeatable-kimi-antonelli-gives-verdict-on-speeding-penalties-in-f1-race",
+      "publishedAt": "Mon, 08 Jun 2026 18:20:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-9f9e18fd",
+      "title": "ECB investigating Stokes and Atkinson after nightclub incident",
+      "summary": "The ECB is investigating a \"breach of team protocols\" involving England men's Test captain Ben Stokes and bowler Gus Atkinson following an incident at a nightclub.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/cricket/news/12040/13552071/ben-stokes-and-gus-atkinson-ecb-investigating-a-breach-of-team-protocols-involving-england-internationals",
+      "publishedAt": "Mon, 08 Jun 2026 17:55:00 BST",
+      "teams": [
+        "英格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-89e146ec",
+      "title": "England fall to five‑wicket defeat against Australia",
+      "summary": "Highlights from Cardiff, where England lost to Australia by five wickets in their Women's T20 World Cup warm-up match.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/watch/video/13552087/england-fall-to-five8209wicket-defeat-against-australia-in-womens-t20-world-cup-warm-up-in-cardiff",
+      "publishedAt": "Mon, 08 Jun 2026 18:35:00 BST",
+      "teams": [
+        "英格兰",
+        "澳大利亚"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-3666d464",
+      "title": "Winning isn't important to Serena Williams? 'Success is in her DNA!'",
+      "summary": "Winning isn't important to 23-time Grand Slam champion Serena Williams? \"Success is in her DNA!\" says Gigi Salmon.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/tennis/news/12040/13552027/serena-williams-winning-isnt-important-to-23-time-grand-slam-champion-success-is-in-her-dna-claims-gigi-salmon",
+      "publishedAt": "Mon, 08 Jun 2026 17:30:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-4d3fcf80",
+      "title": "Papers: Man Utd confident of beating Man City to Anderson signature",
+      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13552149/elliot-anderson-future-man-utd-confident-of-beating-man-city-to-nottm-forest-and-england-midfielder-this-summer",
+      "publishedAt": "Mon, 08 Jun 2026 23:00:00 BST",
+      "teams": [],
+      "confidence": "传闻监控",
+      "category": "rumor"
+    },
+    {
+      "id": "rss-18437b4a",
+      "title": "Former Hull FC and NRL player Evans comes out as gay",
+      "summary": "Former Hull FC prop Kane Evans has come out as gay and revealed a 20-year internal battle regarding his sexuality.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/rugby-league/news/12040/13552049/kane-evans-former-hull-fc-prop-comes-out-as-gay-in-emotional-interview-and-says-i-feel-like-a-weight-has-lifted",
+      "publishedAt": "Mon, 08 Jun 2026 17:06:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-89f3fd3",
+      "title": "Eriksen 'doing well and at home' after collapse during Denmark friendly",
+      "summary": "Christian Eriksen said he has returned home and is \"doing well\" after collapsing during Denmark's friendly with Ukraine.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13551798/christian-eriksen-doing-well-and-at-home-after-collapsing-during-denmark-friendly",
+      "publishedAt": "Mon, 08 Jun 2026 17:00:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-ba5328d4",
+      "title": "Can Littler and Humphries get it right this time and win World Cup of Darts?",
+      "summary": "",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/darts/news/12288/11933951/love-the-darts-podcast-sky-sports",
+      "publishedAt": "Mon, 08 Jun 2026 16:00:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-f00e394a",
+      "title": "Sullivan facing further scrutiny following investigation by BBC and The Times",
+      "summary": "Billionaire businessman David Sullivan, who stepped down as chairman of West Ham on Saturday over allegations of improper conduct, is facing further scrutiny following a joint investigation by the BBC and The Times.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13552124/david-sullivan-former-west-ham-chairman-facing-further-scrutiny-following-investigation-by-bbc-and-the-times",
+      "publishedAt": "Mon, 08 Jun 2026 21:30:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-15fb01f7",
+      "title": "Eriksen to return home 'soon' after collapsing during Denmark friendly",
+      "summary": "Christian Eriksen is conscious after collapsing during Denmark's friendly against Ukraine.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13551756/christian-eriksen-denmark-friendly-with-ukraine-abandoned-after-midfielder-collapses-on-pitch",
+      "publishedAt": "Sun, 07 Jun 2026 19:20:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-ebe7d3cc",
+      "title": "Origi retires: The Liverpool 'legend' who scored when it mattered most",
+      "summary": "Jurgen Klopp said Divock Origi \"is, and will be for me, forever a Liverpool legend\".",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/news/12040/13552005/divock-origi-former-liverpool-and-belgium-striker-announces-retirement-from-professional-football",
+      "publishedAt": "Mon, 08 Jun 2026 15:30:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-9beb5676",
+      "title": "Eagleson signs with Zuffa Boxing and will fight on Sky Sports",
+      "summary": "Zuffa Boxing have announced that featherweight southpaw standout Dylan&#160;Eagleson has signed a long-term promotional pact with the company.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/boxing/news/12040/13551981/dylan160eagleson-commonwealth-games-gold-medallist-signs-long-term-deal-with-zuffa-boxing-and-will-fight-on-sky-sports",
+      "publishedAt": "Mon, 08 Jun 2026 16:00:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-b8623f7d",
+      "title": "Sciver-Brunt says 'body feels OK' after making England comeback against Australia",
+      "summary": "",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/cricket/live-blog/12040/13551949/england-vs-australia-live-cricket-score-updates-video-analysis-from-icc-womens-t20-world-cup-warm-up-match-at-sophia-gardens-cardiff",
+      "publishedAt": "Mon, 08 Jun 2026 14:40:00 BST",
+      "teams": [
+        "英格兰",
+        "澳大利亚"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-b98896fb",
+      "title": "England suffer five-wicket defeat to Australia in T20 World Cup warm-up",
+      "summary": "England succumbed to a five-wicket defeat to rivals Australia in their first T20 World Cup warm-up game in Cardiff.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/cricket/news/12040/13552050/england-vs-australia-hosts-suffer-five-wicket-defeat-in-womens-t20-world-cup-warm-up-in-cardiff",
+      "publishedAt": "Mon, 08 Jun 2026 18:10:00 BST",
+      "teams": [
+        "英格兰",
+        "澳大利亚"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "friendly"
+    },
+    {
+      "id": "rss-2b4e9cab",
+      "title": "Russell admits to being in 'very weird state of mind' after poor run",
+      "summary": "George Russell has admitted he is in a \"very weird state of mind\" after his hopes of a maiden Formula 1 title suffered another major blow in Monaco.",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/f1/news/12040/13551948/george-russell-mercedes-driver-admits-to-being-in-very-weird-state-of-mind-after-falling-further-behind-kimi-antonelli-in-monaco",
+      "publishedAt": "Mon, 08 Jun 2026 15:00:00 BST",
+      "teams": [],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    },
+    {
+      "id": "rss-d6672ac6",
+      "title": "Scotland and McGinn hit back after being labelled 'unprofessional' by Norway boss",
+      "summary": "",
+      "source": "www.skysports.com",
+      "url": "https://www.skysports.com/football/live-blog/12040/13551944/scotland-football-news-live-updates-schedule-and-analysis-of-steve-clarkes-side",
+      "publishedAt": "Mon, 08 Jun 2026 13:24:00 BST",
+      "teams": [
+        "挪威",
+        "苏格兰"
+      ],
+      "confidence": "媒体来源自动抓取",
+      "category": "news"
+    }
+  ],
+  "groupStandings": [
+    {
+      "group": "A",
+      "teams": [
+        {
+          "name": "A1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "teams": [
+        {
+          "name": "B1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "teams": [
+        {
+          "name": "C1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "teams": [
+        {
+          "name": "D1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "E",
+      "teams": [
+        {
+          "name": "E1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "F",
+      "teams": [
+        {
+          "name": "F1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "G",
+      "teams": [
+        {
+          "name": "G1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "H",
+      "teams": [
+        {
+          "name": "H1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "I",
+      "teams": [
+        {
+          "name": "I1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "J",
+      "teams": [
+        {
+          "name": "J1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "K",
+      "teams": [
+        {
+          "name": "K1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "L",
+      "teams": [
+        {
+          "name": "L1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    }
+  ]
+}
